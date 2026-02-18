@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pth
+*.onnx
+*.zip
+.env
+.ipynb_checkpoints

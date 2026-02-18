@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchvision
+numpy
+opencv-python
+scikit-learn
+matplotlib
+onnx
+onnxruntime
+albumentations
+pandas
+tqdm
+scikit-image

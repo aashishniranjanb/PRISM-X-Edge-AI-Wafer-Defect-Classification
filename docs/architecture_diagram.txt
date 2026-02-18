@@ -1,0 +1,1 @@
+Placeholder: docs/architecture_diagram.png (create visual showing: Image -> CNN -> Texture -> Fusion -> Classifier -> ONNX -> eIQ)
